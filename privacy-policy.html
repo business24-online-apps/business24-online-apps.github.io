@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Business24 Apps</title>
+  <meta name="description" content="Privacy policy for the apps and website of Business24 Apps.">
+  <link rel="canonical" href="https://apps.business24.online/privacy-policy.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2210%22%20fill%3D%22%230b5a3c%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CHelvetica%2CArial%2Csans-serif%22%20font-size%3D%2235%22%20font-weight%3D%22800%22%20letter-spacing%3D%22-1.5%22%20fill%3D%22%23f3faf6%22%3E24%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+  <style>
+/* Idea: the opening hours sign in a shop window. One green, plain type, 24 marks for 24 hours. */
+:root {
+  color-scheme: light dark;
+  --bg: #f5f8f6; --ink: #12211a; --muted: #4c5e55; --line: #cfdad4;
+  --sign: #0b5a3c; --sign-ink: #f3faf6; --sign-muted: #c0dccf; --sign-line: #4a8a70;
+  --accent: #0b5a3c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101714; --ink: #e4ece8; --muted: #a3b3ab; --line: #2b3832;
+    --sign: #0d4630; --accent: #86cba9;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.wrap { width: min(100% - 48px, 1040px); margin-inline: auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 16px; z-index: 2; padding: 12px 16px; background: var(--bg); }
+
+.sign { background: var(--sign); color: var(--sign-ink); }
+.sign a { color: inherit; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 24px; padding-block: 16px; }
+.brand { font-weight: 750; font-size: 1.125rem; text-decoration: none; padding-block: 8px; }
+.bar nav { display: flex; gap: 24px; }
+.bar nav a { padding-block: 10px; text-decoration: none; }
+.bar nav a:hover, .bar nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+
+.hero { padding-block: 72px 64px; }
+.hero h1 { font-size: clamp(2.5rem, 7.5vw, 5rem); font-weight: 780; max-width: 13ch; letter-spacing: -0.035em; line-height: 1.02; }
+.hero p { margin-top: 24px; max-width: 46ch; font-size: 1.1875rem; color: var(--sign-muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 32px; }
+.button { display: inline-block; padding: 14px 24px; border-radius: 4px; background: var(--sign-ink); font-weight: 650; text-decoration: none; }
+.sign .button { color: #0b4a32; }
+.button:hover { background: #fff; }
+
+.hours { display: grid; grid-template-columns: repeat(24, 1fr); gap: 4px; padding-bottom: 32px; }
+.hours i { height: 32px; border: 1px solid var(--sign-line); border-radius: 2px; }
+.hours i.now { background: var(--sign-ink); border-color: var(--sign-ink); }
+
+section { padding-block: 72px; }
+section + section { border-top: 1px solid var(--line); }
+.split { display: grid; grid-template-columns: 1fr 2fr; gap: 24px 48px; }
+h2 { font-size: 1.75rem; font-weight: 720; }
+.body > * + * { margin-top: 16px; }
+.body > .facts { margin-top: 32px; }
+.body p { max-width: 62ch; }
+.muted { color: var(--muted); }
+
+.apps { list-style: none; padding: 0; }
+.app { display: grid; grid-template-columns: 64px 1fr auto; gap: 8px 24px; align-items: center; padding-block: 20px; border-bottom: 1px solid var(--line); }
+.app:first-child { padding-top: 0; }
+.app img { width: 64px; height: 64px; border-radius: 14px; display: block; }
+.app h3 { font-size: 1.125rem; }
+.app p { color: var(--muted); }
+
+.facts > div { padding-block: 20px; border-bottom: 1px solid var(--line); }
+.facts > div:first-child { padding-top: 0; }
+.facts > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.facts dt { font-weight: 680; }
+.facts dd { color: var(--muted); max-width: 60ch; }
+.mail { font-size: clamp(1.125rem, 4.4vw, 2rem); font-weight: 680; overflow-wrap: anywhere; }
+
+footer { border-top: 1px solid var(--line); padding-block: 32px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
+footer span { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+footer a { color: inherit; }
+
+@media (max-width: 680px) {
+  .split { grid-template-columns: 1fr; }
+  .hero { padding-block: 48px; }
+  section { padding-block: 48px; }
+  .hours { gap: 2px; }
+  .app { grid-template-columns: 64px 1fr; }
+  .app > a { grid-column: 2; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Home */
+.hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; }
+.board { justify-self: end; width: 100%; max-width: 340px; background: var(--sign-ink); color: #0b4a32; border-radius: 4px; padding: 24px; }
+.board b { display: block; font-size: 7.5rem; line-height: 1; letter-spacing: -0.06em; font-weight: 800; }
+.board p { margin: 0; color: inherit; font-size: 1rem; }
+.board dl { margin-top: 20px; border-top: 2px solid #0b4a32; }
+.board dl div { display: flex; justify-content: space-between; gap: 16px; padding-block: 8px; border-bottom: 1px solid #a9c9bb; }
+.board dt { font-weight: 650; }
+.board .clock { font-variant-numeric: tabular-nums; }
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 40px; counter-reset: s; }
+.steps li { border-top: 3px solid var(--accent); padding-top: 16px; counter-increment: s; }
+.steps li::before { content: counter(s); font-size: 2rem; font-weight: 760; line-height: 1.2; color: var(--accent); }
+.steps h3 { font-size: 1.125rem; margin-top: 8px; }
+.steps p { color: var(--muted); margin-top: 8px; }
+details { border-bottom: 1px solid var(--line); }
+.body > details + details { margin-top: 0; }
+summary { cursor: pointer; padding-block: 16px; font-weight: 680; }
+details p { padding-bottom: 20px; color: var(--muted); }
+.band { padding-block: 64px; }
+.band .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px 48px; }
+.band p { margin-top: 12px; max-width: 50ch; color: var(--sign-muted); }
+
+/* Inner pages */
+.page-head { padding-block: 48px 56px; }
+.page-head h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 760; }
+.page-head p { margin-top: 16px; color: var(--sign-muted); max-width: 52ch; }
+.prose { max-width: 66ch; margin-inline: 0; }
+.prose h2 { font-size: 1.375rem; margin-top: 40px; }
+.prose p, .prose ul { margin-top: 12px; }
+.prose ul { padding-left: 1.25rem; }
+.prose li + li { margin-top: 8px; }
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .board { justify-self: start; }
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) { .steps { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sign">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="index.html">Business24 Apps</a>
+      <nav aria-label="Main">
+        <a href="index.html#apps">Apps</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="page-head">
+      <h1>Privacy policy</h1>
+      <p>For the apps and website of Business24 Apps. Last updated 29 December 2026.</p>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section>
+    <div class="wrap">
+      <div class="prose">
+<p>This policy explains what information is collected when you use an app published by Business24 Apps ("we", "us") or visit apps.business24.online. Our apps do different things, so not every part applies to every app. The app's store page also has a data safety or privacy section for that app. If an app has its own privacy policy, that one applies to it.</p>
+<h2>Information our apps may use</h2>
+<ul>
+<li><strong>Things you create or choose in the app,</strong> such as settings, photos or files. These are used to provide the feature you are using.</li>
+<li><strong>Device permissions,</strong> such as camera, microphone, storage or notifications. An app asks only when a feature needs one, and you can turn it off in your phone settings.</li>
+<li><strong>Purchase status,</strong> if an app has paid features. The app store handles the payment. We do not receive your full card details.</li>
+<li><strong>Technical information,</strong> such as device model, system version, IP address and crash details, which can be collected by us or by the services listed below.</li>
+</ul>
+<h2>Ads</h2>
+<p>Some of our apps show ads. The ad partners in those apps may collect your device's advertising ID, IP address, approximate location based on it, device information and how you interact with ads. They use this to show and measure ads and to prevent fraud. Where the law requires it, the app asks for your consent first.</p>
+<p>Depending on the app, partners may include:</p>
+<ul>
+<li>Google AdMob: <a href="https://policies.google.com/privacy">Google privacy policy</a></li>
+<li>Unity LevelPlay and Unity Ads: <a href="https://unity.com/legal/privacy-policy">Unity privacy policy</a></li>
+<li>Meta Audience Network: <a href="https://www.facebook.com/privacy/policy/">Meta privacy policy</a></li>
+</ul>
+<p>You can reset or delete your advertising ID in Android settings, or turn off tracking in iOS settings.</p>
+<h2>Who information is shared with</h2>
+<p>We do not sell your personal information for money. Information is shared with the service providers that make an app work, such as the ad partners above and the app store, and when the law requires it.</p>
+<h2>This website</h2>
+<p>This website has no ads, analytics or cookies of its own. It is hosted on GitHub Pages, which may log your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+<h2>When you email us</h2>
+<p>We receive your email address and what you write, and use them to reply and deal with your request.</p>
+<h2>Security</h2>
+<p>We take reasonable steps to protect information, including using encrypted connections when our apps send data to us. No method is completely secure.</p>
+<h2>Keeping and deleting information</h2>
+<p>Information stored only on your phone stays there until you delete it, clear the app's data or uninstall the app. We keep emails and any other information we hold only as long as we need it for the purposes above or the law requires. To ask us to delete your information, email <a href="mailto:contact@app.business24.online">contact@app.business24.online</a> with the app name.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to see, correct or delete your personal information, to object to how it is used, or to withdraw consent. Email us to make a request. You can also complain to your local data protection authority.</p>
+<h2>Children</h2>
+<p>Unless an app's store page says otherwise, our apps are not aimed at children under 13, and we do not knowingly collect their personal information. If you think a child has given us information, email us and we will delete it.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will post the new version here and update the date at the top.</p>
+<h2>Contact</h2>
+<p>Business24 Apps, <a href="mailto:contact@app.business24.online">contact@app.business24.online</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Business24 Apps</span>
+    <span><a href="contact.html">Contact</a> <a href="privacy-policy.html" aria-current="page">Privacy policy</a> <a href="terms.html">Terms</a></span>
+  </div>
+</footer>
+</body>
+</html>
